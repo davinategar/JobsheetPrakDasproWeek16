@@ -1,3 +1,4 @@
+
 public class Experiment1 {
 
     static int factorialRecursive(int n) {
@@ -19,7 +20,13 @@ public class Experiment1 {
     }
 
     public static void main(String[] args) {
-        System.out.println("Recursive: " + factorialRecursive(5));
-        System.out.println("Iterative: " + factorialIterative(5));
+        int[] numbers = {0, 1, 5};
+
+        for (int n : numbers) {
+            System.out.println("n = " + n);
+            System.out.println("Recursive: " + factorialRecursive(n));
+            System.out.println("Iterative: " + factorialIterative(n));
+            System.out.println();
+        }
     }
 }
